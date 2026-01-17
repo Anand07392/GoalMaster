@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 5ee582b4f718be34a96a353fd77bd17f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 26548815281057195
+    second: GoalKeeper_0
+  - first:
+      213: -7459749070482325126
+    second: GoalKeeper_1
+  - first:
+      213: -7593566928776935243
+    second: GoalKeeper_2
+  - first:
+      213: 5480266304590483586
+    second: GoalKeeper_3
+  - first:
+      213: -443195701309472262
+    second: GoalKeeper_4
+  - first:
+      213: -5848250834673876930
+    second: GoalKeeper_5
+  - first:
+      213: 183862196485224918
+    second: GoalKeeper_6
+  - first:
+      213: -7196725315100342129
+    second: GoalKeeper_7
+  - first:
+      213: 8144036059621027179
+    second: GoalKeeper_8
+  - first:
+      213: -4615815767766998141
+    second: GoalKeeper_9
+  - first:
+      213: 4766680881384458418
+    second: GoalKeeper_10
+  - first:
+      213: 5415889119969197931
+    second: GoalKeeper_11
+  - first:
+      213: -2838996956258220585
+    second: GoalKeeper_12
+  - first:
+      213: 3517262326004615895
+    second: GoalKeeper_13
+  - first:
+      213: -8815522675703824595
+    second: GoalKeeper_14
+  - first:
+      213: -4590860156786897617
+    second: GoalKeeper_15
+  - first:
+      213: 1268532729294043854
+    second: GoalKeeper_16
+  - first:
+      213: -7764175011351770121
+    second: GoalKeeper_17
+  - first:
+      213: 2432278063010942485
+    second: GoalKeeper_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GoalKeeper_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 375
+        width: 89
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bade800c1025e5000800000000000000
+      internalID: 26548815281057195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 365
+        width: 70
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71c95c6eb5a97890800000000000000
+      internalID: -7459749070482325126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_2
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 388
+        width: 72
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8c8185c1b3e9690800000000000000
+      internalID: -7593566928776935243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 388
+        width: 35
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28098a71b21dd0c40800000000000000
+      internalID: 5480266304590483586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_4
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 325
+        width: 153
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af108799bd379d9f0800000000000000
+      internalID: -443195701309472262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_5
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 307
+        width: 35
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30c1e9e9d6d6dea0800000000000000
+      internalID: -5848250834673876930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 307
+        width: 43
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9ff1d81b53d8200800000000000000
+      internalID: 183862196485224918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_7
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 308
+        width: 35
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88026fa478102c90800000000000000
+      internalID: -7196725315100342129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_8
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 308
+        width: 48
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6deea3b5ad650170800000000000000
+      internalID: 8144036059621027179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_9
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 308
+        width: 58
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383e99dc30451ffb0800000000000000
+      internalID: -4615815767766998141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_10
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 236
+        width: 98
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b80194b107a62240800000000000000
+      internalID: 4766680881384458418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_11
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 207
+        width: 132
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fbaa2c57a192b40800000000000000
+      internalID: 5415889119969197931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_12
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1
+        width: 163
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d540d75f4bd998d0800000000000000
+      internalID: -2838996956258220585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_13
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 231
+        width: 97
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da8e534373dfc030800000000000000
+      internalID: 3517262326004615895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_14
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 158
+        width: 128
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fb54545d8f8a580800000000000000
+      internalID: -8815522675703824595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_15
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 166
+        width: 89
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d0935c20df940c0800000000000000
+      internalID: -4590860156786897617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_16
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 3
+        width: 153
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca378bdbcbba9110800000000000000
+      internalID: 1268532729294043854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_17
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 47
+        width: 90
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbc96aa6fb104490800000000000000
+      internalID: -7764175011351770121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoalKeeper_18
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 14
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e0eb4f20031c120800000000000000
+      internalID: 2432278063010942485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GoalKeeper_0: 26548815281057195
+      GoalKeeper_1: -7459749070482325126
+      GoalKeeper_10: 4766680881384458418
+      GoalKeeper_11: 5415889119969197931
+      GoalKeeper_12: -2838996956258220585
+      GoalKeeper_13: 3517262326004615895
+      GoalKeeper_14: -8815522675703824595
+      GoalKeeper_15: -4590860156786897617
+      GoalKeeper_16: 1268532729294043854
+      GoalKeeper_17: -7764175011351770121
+      GoalKeeper_18: 2432278063010942485
+      GoalKeeper_2: -7593566928776935243
+      GoalKeeper_3: 5480266304590483586
+      GoalKeeper_4: -443195701309472262
+      GoalKeeper_5: -5848250834673876930
+      GoalKeeper_6: 183862196485224918
+      GoalKeeper_7: -7196725315100342129
+      GoalKeeper_8: 8144036059621027179
+      GoalKeeper_9: -4615815767766998141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
